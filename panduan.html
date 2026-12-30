@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panduan pengguna Smart Tools Assist">
+    <title>Panduan Pengguna | Smart Tools Assist</title>
+    <link rel="icon" type="image/png" href="assets/logo-puskesmas.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-puskesmas.png" alt="Logo Smart Tools Assist">
+          <div>
+            <div class="brand-name">Smart Tools Assist</div>
+            <div class="tagline">Smarter Workflow, Better Healthcare</div>
+          </div>
+        </a>
+        <span class="version">Panduan Pengguna · v1.1.5</span>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="intro">
+        <div class="eyebrow">PUSAT BANTUAN</div>
+        <h1>Panduan Pengguna</h1>
+        <p>Temukan panduan lengkap mengenai fungsi, konfigurasi, dan langkah penggunaan setiap fitur Smart Tools Assist. Pilih fitur melalui navigasi yang tersedia untuk mengakses petunjuk penggunaan secara langsung.</p>
+      </section>
+
+      <div class="content-shell">
+
+        <aside class="side-info">
+
+          <!-- Menu Panduan -->
+          <div class="side-title">PANDUAN PENGGUNA</div>
+
+          <button class="side-link active" data-target="overview">
+            <i class="bi bi-book"></i>
+            <span>Pengenalan</span>
+          </button>
+
+          <button class="side-link" data-target="prolanis">
+            <i class="bi bi-calendar-check"></i>
+            <span>Reminder Prolanis</span>
+          </button>
+
+          <button class="side-link" data-target="tags">
+            <i class="bi bi-tags"></i>
+            <span>JAKSIMPUS Tags</span>
+          </button>
+
+          <button class="side-link" data-target="reload">
+            <i class="bi bi-arrow-repeat"></i>
+            <span>Auto Reload</span>
+          </button>
+
+          <button class="side-link" data-target="note">
+            <i class="bi bi-sticky"></i>
+            <span>Note Assist</span>
+          </button>
+
+          <!-- Menu Informasi -->
+          <div class="side-title side-title-spaced">
+            INFORMASI & KEBIJAKAN
+          </div>
+
+          <a class="side-link" href="privacy-policy.html" rel="noopener noreferrer">
+
+            <i class="bi bi-shield-check"></i>
+            <span>Kebijakan Privasi</span>
+            <i class="bi bi-box-arrow-up-right external-mark"></i>
+          </a>
+
+          <!-- Informasi Penggunaan -->
+          <div class="side-tip">
+            <div class="side-tip-title">
+              <i class="bi bi-lightbulb"></i>
+              Informasi Penggunaan
+            </div>
+            <p>
+              Pastikan ekstensi aktif dan Anda membuka halaman
+              sistem informasi manajemen puskesmas yang didukung sebelum menggunakan fitur.
+            </p>
+          </div>
+
+        </aside>
+
+        <article class="guide" aria-live="polite">
+          <section class="guide-panel active" id="overview" role="tabpanel">
+            <div class="panel-kicker">MULAI DI SINI</div>
+            <h2>Selamat datang di Smart Tools Assist</h2>
+            <p class="lead">Smart Tools Assist menyediakan beberapa alat bantu untuk mendukung alur kerja pada sistem informasi manajemen puskesmas.</p>
+            <div class="notice"><b>Perhatian</b>
+              <p>Kontrol fitur pada popup hanya dapat digunakan ketika tab aktif berada pada <strong>https://jaksimpus.jakarta.go.id</strong>. Jika dibuka pada situs lain, ekstensi tidak dapat digunakan.</p>
+            </div>
+            <h3>Mengenal popup ekstensi</h3>
+            <img class="popup-shot" src="assets/tampilan-popup.png" alt="Tampilan popup Smart Tools Assist versi 1.1.5">
+            <ol class="steps">
+              <li>Klik ikon Smart Tools Assist pada toolbar Chrome untuk membuka popup pengaturan.</li>
+              <li>Gunakan sakelar di samping nama fitur untuk mengaktifkan atau menonaktifkannya.</li>
+              <li>Jika fitur memiliki pengaturan tambahan, atur sesuai kebutuhan.</li>
+              <li>Status perubahan akan ditampilkan sementara pada popup.</li>
+            </ol>
+            <div class="feature-grid">
+              <div><b>Reminder Prolanis</b><span>Membantu melihat informasi riwayat dan jadwal Prolanis pasien.</span></div>
+              <div><b>Jaksimpus Tags</b><span>Menyisipkan template teks ke kolom input/textarea.</span></div>
+              <div><b>Auto Reload</b><span>Memuat ulang halaman pendaftaran sesuai interval.</span></div>
+              <div><b>Note Assist</b><span>Menyediakan catatan melayang pada halaman.</span></div>
+            </div>
+          </section>
+
+          <section class="guide-panel" id="prolanis" role="tabpanel" hidden>
+            <h2>Reminder Prolanis</h2>
+            <p class="lead">Fitur untuk membantu menampilkan informasi terkait riwayat kunjungan Prolanis pasien pada alur kerja sistem informasi manajemen puskesmas.</p>
+            <h3>Cara mengaktifkan</h3>
+            <ol class="steps">
+              <li>Buka situs sistem informasi manajemen puskesmas pada Chrome.</li>
+              <li>Klik ikon Smart Tools Assist di toolbar browser.</li>
+              <li>Pastikan sakelar <b>Reminder Prolanis</b> dalam posisi aktif.</li>
+            </ol>
+            <h3>Cara menggunakan</h3>
+            <ol class="steps">
+              <li>Lanjutkan ke halaman dan proses pencarian atau pemeriksaan data pasien seperti biasa.</li>
+              <li>Ketika data pasien diproses, ekstensi mencoba mencari riwayat berdasarkan NIK. Jika tidak ditemukan, pencarian dapat dilanjutkan menggunakan nomor BPJS yang tersedia.</li>
+              <li>Informasi riwayat paket Prolanis yang dikenali digunakan untuk membantu menampilkan pengingat jadwal.</li>
+            </ol>
+            <b>Contoh Notifikasi Reminder Prolanis</b>
+            <img class="popup-shot" src="assets/Notifikasi Reminder Prolanis Pasien.png" alt="Tampilan popup Smart Tools Assist versi 1.1.5">
+            <div class="notice"><b>Catatan</b>
+              <p>Pembacaan riwayat bergantung pada ketersediaan data dan struktur halaman sumber. Pastikan hasil pengingat selalu diverifikasi dengan data pelayanan sebelum ditindaklanjuti.</p>
+            </div>
+          </section>
+
+          <section class="guide-panel" id="tags" role="tabpanel" hidden>
+            <h2>Jaksimpus Tags</h2>
+            <p class="lead">Menyediakan tombol template teks pada halaman agar teks yang sering digunakan dapat disisipkan ke kolom isian dengan lebih cepat.</p>
+            <h3>Cara mengaktifkan</h3>
+            <ol class="steps">
+              <li>Buka halaman sistem informasi manajemen puskesmas yang digunakan untuk pengisian data.</li>
+              <li>Buka popup Smart Tools Assist.</li>
+              <li>Aktifkan sakelar <b>Jaksimpus Tags</b>.</li>
+            </ol>
+            <h3>Menyisipkan template</h3>
+            <ol class="steps">
+              <li>Letakkan kursor pada kolom input, textarea, atau area teks yang akan diisi.</li>
+              <li>Pilih tombol template pada panel <b>Jaksimpus Tags</b> yang tampil di halaman.</li>
+              <li>Teks template akan disisipkan pada posisi kursor, bukan mengganti seluruh isi kolom.</li>
+            </ol>
+            <h3>Mengelola template</h3>
+            <ol class="steps">
+              <li>Klik <b>Kelola Template</b> pada panel.</li>
+              <li>Isi nama template dan teks yang ingin disimpan, lalu klik <b>Tambah Template</b>.</li>
+              <li>Gunakan tombol <b>Edit</b> untuk mengubah template atau <b>Hapus</b> untuk menghapusnya.</li>
+              <li>Seret baris template untuk mengubah urutannya.</li>
+            </ol>
+            <div class="notice"><b>Tips</b>
+              <p>Pastikan kursor sudah berada di kolom tujuan sebelum memilih template. Template tersimpan secara lokal pada browser.</p>
+            </div>
+          </section>
+
+          <section class="guide-panel" id="reload" role="tabpanel" hidden>
+            <h2>Auto Reload</h2>
+            <p class="lead">Memuat ulang halaman secara otomatis berdasarkan interval yang ditentukan pengguna.</p>
+            <h3>Cara mengatur</h3>
+            <ol class="steps">
+              <li>Buka halaman <b>Laporan Kunjungan</b> pada sistem informasi manajemen puskesmas.</li>
+              <li>Buka popup Smart Tools Assist.</li>
+              <li>Aktifkan sakelar <b>Auto Reload</b>.</li>
+              <li>Tentukan nilai interval pada kolom angka.</li>
+              <li>Pilih satuan <b>Detik</b> atau <b>Menit</b>.</li>
+            </ol>
+            <div class="notice warning"><b>Rentang interval</b>
+              <p>Interval yang diterima adalah bilangan bulat 1–1440. Halaman akan dimuat ulang berulang kali selama fitur aktif.</p>
+            </div>
+            <h3>Menonaktifkan</h3>
+            <p>Matikan kembali sakelar Auto Reload pada popup. Pengaturan interval tetap tersimpan untuk penggunaan berikutnya.</p>
+            <div class="notice"><b>Perhatian</b>
+              <p>Reload dapat mengganggu pengisian yang belum disimpan. Pastikan tidak ada data atau pekerjaan yang sedang berlangsung sebelum mengaktifkannya.</p>
+            </div>
+          </section>
+
+          <section class="guide-panel" id="note" role="tabpanel" hidden>
+            <h2>Note Assist</h2>
+            <p class="lead">Menyediakan catatan melayang (sticky notes) yang dapat digunakan untuk mencatat informasi sementara pada halaman.</p>
+            <h3>Cara mengaktifkan</h3>
+            <ol class="steps">
+              <li>Buka situs sistem informasi manajemen puskesmas pada Chrome.</li>
+              <li>Klik ikon Smart Tools Assist.</li>
+              <li>Aktifkan sakelar <b>Note Assist</b>.</li>
+              <li>Catatan melayang akan muncul pada halaman yang didukung.</li>
+            </ol>
+            <h3>Menggunakan catatan</h3>
+            <ol class="steps">
+              <li>Ketik judul pada bagian atas catatan dan isi catatan pada area teks.</li>
+              <li>Gunakan tombol <b>+</b> atau <b>Tambah Catatan</b> untuk membuat catatan baru.</li>
+              <li>Geser bagian header untuk memindahkan posisi catatan.</li>
+              <li>Tarik sudut catatan untuk mengubah ukurannya.</li>
+              <li>Pilih warna pada bagian bawah catatan untuk mengganti warna.</li>
+              <li>Gunakan tombol minimalkan untuk meringkas catatan atau tombol <b>×</b> untuk menghapusnya.</li>
+            </ol>
+            <div class="notice"><b>Penyimpanan</b>
+              <p>Isi, judul, warna, ukuran, dan posisi catatan disimpan otomatis secara lokal berdasarkan domain situs.</p>
+            </div>
+          </section>
+        </article>
+      </div>
+      <footer>Developed by <strong>MasterApps</strong> · Smart Tools Assist v1.1.5</footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
